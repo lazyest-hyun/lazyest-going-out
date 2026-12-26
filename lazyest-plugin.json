@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "hostAPI": 1,
+  "id": "user-lazyest-going-out",
+  "version": 1,
+  "title": "외출 체크",
+  "settings": {
+    "schemaVersion": 1,
+    "fields": [
+      {
+        "key": "plan",
+        "label": "오늘 일정",
+        "kind": "choice",
+        "default": "errand",
+        "options": [
+          {"id": "errand", "label": "가벼운 외출"},
+          {"id": "work", "label": "출근·등교"},
+          {"id": "overnight", "label": "하룻밤 이상"}
+        ]
+      },
+      {"key": "daily", "label": "휴대폰 · 지갑 · 열쇠", "kind": "bool", "default": false},
+      {"key": "bag", "label": "오늘 쓸 물건 챙기기", "kind": "bool", "default": false},
+      {"key": "weather", "label": "날씨 보고 우산·겉옷 챙기기", "kind": "bool", "default": false},
+      {"key": "power", "label": "조명과 안 쓰는 가전 끄기", "kind": "bool", "default": false},
+      {"key": "lock", "label": "창문과 현관 잠금 확인", "kind": "bool", "default": false}
+    ]
+  }
+}
